@@ -1,0 +1,2 @@
+#### Why isn't this 64-bit? Stop making new software that's only 32-bit!
+Well, actually, it doesn't _need_ to be 64-bit. Furthermore, the DME-N network MIDI driver is 32-bit only, and doesn't work with 64-bit apps.
