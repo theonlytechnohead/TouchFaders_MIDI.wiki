@@ -1,0 +1,3 @@
+Welcome to the TouchFaders MIDI wiki!
+
+Nothing to see here yet, go check out the QQ's...
