@@ -1,4 +1,4 @@
-Welcome to the TouchFaders MIDI wiki!
+## Welcome to the TouchFaders MIDI wiki!
+If you've got technical questions about *how this works*, take a look at [[this page|How this works]]
 
-If you've got technical questions about *how this works*, I've got plenty of details to share.  
-Check out how to convert common data from the console's MIDI format to usable data at [[data decoding|Data decoding]]
+If you want the nitty-gritty of how to interface with the console, right from the basics, then [[data decoding|Data decoding]] is what you want
