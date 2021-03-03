@@ -1,0 +1,36 @@
+- [x] Add general config file for storing data about settings
+- [x] Implement 'versioning' and settings for other config files
+- [x] Add UI to adjust settings
+- [x] Update 'Add device' dialog UI to be scalable, rearrange vertically
+- [x] ~~Find the MIDI command for the 'selected channel' info~~ Does not exist 😢
+  - [x] ~~Implement 'selected channel' status into main window UI~~
+- [x] User configurable device ID
+- [X] User configurable mixes (you need reconnect devices to update changes)
+- [x] User configurable channels (as above)
+- [x] User configurable channel linking, or getting channel link groups from the console
+  - [ ] Communicate linked channel volumes on to remove devices, etc...
+- [x] Support LS9-16
+- [x] Channel configuration editor
+ - [x] Channel names
+ - [x] Channel link group
+- [x] Selected channel information, take two
+  - [x] Channel level
+  - [x] Channel name (ASCII, once you correct the 7bit encoding of MIDI from 5bytes down to 4bytes + a nibble of 0's)
+  - [x] Channel colour
+  - [x] Channel icon
+- [x] WinAPI audio session control via MIDI! (no name though, as pending above)
+  - [x] Console -> PC
+  - [x] PC -> Console
+  - [x] fix stuff to avoid feedback loop, so that the SessionUI slider actually works properly (there were multiple levels of feedback, yikes)
+- [x] zerOSConf implementation!
+  - [x] update zerOSConf implementation for truly zeroconf operation
+    - [x] rework and gut out the OSC device handling for more dynamic connections
+    - [x] remove support for legacy clients
+- [x] Mix metering data
+  - [x] Get detailed data
+  - [x] Broadcast detailed data
+- [ ] rework all the MIDI code
+  - [ ] QL5 support
+    - [ ] QL1 support?
+  - [ ] CL series?
+    - [ ] Rivage?
