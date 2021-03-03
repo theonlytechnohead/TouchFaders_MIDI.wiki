@@ -1,7 +1,8 @@
+### The basics
 I'm assuming you know about MIDI, how it works, and you've looked at the Parameter Changelist spreadsheet for the console.  
 If not, see [[MIDI basics|MIDI-basics]] first
 
-## Prerequisite info
+### Prerequisite info
 Decoding the MIDI data from the console can sometimes be tricky in practice.  
 This page is here to provide working examples in C#, although this can be easily ported to C, C++, Java, and more with some effort.  
 There are some conventions that I will assume:
