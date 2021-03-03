@@ -22,9 +22,9 @@ Now, you can safely add the LSB to your new `ushort` to get the final value, as 
 At this point, `channel` is the 0-indexed channel for the mixer, e.g. `CH 1` is at index **0**.
 
 ## How to convert a fader value to a number
-e.g. how do you get from `00 00 00 06 37` to `0dB`?  
-Short answer? You don't, not very easily.  
-Longer answer:  
+or, how do you get from `00 00 00 06 37` to `0dB`?  
+You don't, not very easily.  
+Otherwise, to get from `06 37` to `823`:  
 
-To get from the fader value to an integer between 0 and 1023 (the full range of any fader on the console), you can simply use the last byte as the LSB, and the next byte to the left as the MSB, applied to [this code](#How-to-convert-an-MSB-and-LSB-to-a-single-value). Given `06 37` you should end up with `823`.  
+To get from the fader value to an integer between 0 and 1023 (the full range of any fader on the console), you can simply use the last byte as the LSB, and the next byte to the left as the MSB, applied to [this code](#How-to-convert-an-MSB-and-LSB-to-a-single-value).
 After that, it's up to you to use the tables provided in the Parameter Changelist spreadsheet to look up the appropriate decibel values for the fader you're adjusting.
