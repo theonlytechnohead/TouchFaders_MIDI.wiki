@@ -7,7 +7,7 @@ This page is here to provide working examples in C#, although this can be easily
 There are some conventions that I will assume:
 * All values will be in hexadecimal format (0-9, A-F)
 * I will be focusing on what to do with the actual data bytes, not how to get them or manage the MIDI connection, etc.
-* Given the MIDI SysEx format of `{ F0, 43, 1n, 3E, 12, cc, eh, el, ih, il, ch, cl, dd, dd, dd, dd, dd, F7 }`, I will refer to the data bytes `dd` as data1 through data5 where applicable
+* Given the MIDI SysEx format of `{ 43, 1n, 3E, 12, cc, eh, el, ih, il, ch, cl, dd, dd, dd, dd, dd, F7 }`, I will refer to the data bytes `dd` as data1 through data5 where applicable
 
 ## How to convert an MSB and LSB to a single value
 i.e. how do you get the actual channel number from `ch` and `cl`?  
