@@ -1,5 +1,5 @@
 ## Welcome to the TouchFaders MIDI wiki!
-To get started, see the [[Guide|Guide]]
+To get started, see the [[guide|Guide]]
 
 If you've got technical questions about *how this works*, take a look at [[this page|How this works]]
 
