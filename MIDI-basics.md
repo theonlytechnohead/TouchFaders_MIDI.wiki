@@ -85,9 +85,9 @@ As an example, let's look at kInputOn -> kChannelOn:
 | `3E` | Digital mixer |
 | `12` | LS9 |
 | `01` | Data category |
-| `00` | Element number, high |
+| `00` | Element number, high **'kInputOn'** |
 | `31` | Element number, low **'kInputOn'** |
-| `00` | Index number, high |
+| `00` | Index number, high **'kChannelOn'** |
 | `00` | Index number, low **'kChannelOn'** |
 | `cc` | Channel index, high |
 | `cc` | Channel index, low |
