@@ -24,10 +24,11 @@ Now that we know how *one* byte is transmitted, we can forget about it completel
 We'll just assume that a `byte` contains a value from 0-127, and can be magically communicated by MIDI.  
 MIDI transmits various types of messages, the simplest being a collection of 3 bytes: one status, and two data.  
 For example, the MIDI 'Note on' message for turning on middle-C with moderate velocity is: `92 3C 64`  
-We can break this down further as:  
-`92` - Note on `90` on channel 3 `2`  
-`3C` - decimal 60, typically middle-C  
-`64` - velocity set to decimal 100, which is 100/127 = ~80% (how hard the note/key is hit)  
+| byte | details |
+| :---: | :--- |
+| `92` | Note on `90` on channel 3 `2` |
+|`3C` | decimal 60, typically middle-C |
+| `64`| velocity set to decimal 100, which is 100/127 = ~80% (how hard the note/key is hit) |
 
 One thing to note: some MIDI commands specify a 'channel.' This allows for multiple MIDI devices to be connected together, yet still control them separately, by using the channels to separate commands.  
 Other MIDI commands don't have a channel, and all devices will thus react to them.  
