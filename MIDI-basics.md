@@ -46,7 +46,7 @@ Now that you've heard about MIDI commands several times, and you understand how 
 | `Dn` | Channel pressure | 1 | pressure |
 | `En` | Pitch bend | 2 | bend LSB | bend MSB |
 | `Fx` | **System common** | | **these messages don't** | **have a channel** |
-| `F0` | Start system exclusive | *0+* | manufacturer ID | *manufacturer-specified* |
+| `F0` | Start system exclusive | *1+* | manufacturer ID | *manufacturer-specified* |
 | `F1` | *Reserved* |
 | `F2` | Playback position | 2 | position LSB | position MSB |
 | `F3` | Playback select | 1 | song number |
