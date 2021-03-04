@@ -1,6 +1,6 @@
 ### The basics
 I'm assuming you know about MIDI, how it works, and you've looked at the Parameter Changelist spreadsheet for the console.  
-If not, see [[MIDI basics|MIDI-basics]] first
+If not, see [[MIDI basics|MIDI-basics]] first, and read all the way down to the [[SysEx format|MIDI-basics#How-does-the-SysEx-format-work]]
 
 ### Prerequisite info
 Decoding the MIDI data from the console can sometimes be tricky in practice.  
