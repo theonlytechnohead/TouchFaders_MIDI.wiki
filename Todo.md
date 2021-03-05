@@ -8,7 +8,7 @@
 - [X] User configurable mixes (you need reconnect devices to update changes)
 - [x] User configurable channels (as above)
 - [x] User configurable channel linking, or getting channel link groups from the console
-  - [ ] Communicate linked channel volumes on to remove devices, etc...
+  - [ ] Communicate linked channel volumes on to remote devices, etc...
 - [x] Support LS9-16
 - [x] Channel configuration editor
  - [x] Channel names
@@ -34,3 +34,4 @@
     - [ ] QL1 support?
   - [ ] CL series?
     - [ ] Rivage?
+- [x] Input patch name
